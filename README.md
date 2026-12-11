@@ -4,6 +4,8 @@
 
 🔎 **Je recherche un stage de 10 semaines, du 19 avril au 25 juin 2027**, en développement web ou logiciel
 
+🌐 **Mon portfolio : [noepetit.github.io](https://noepetit.github.io)**
+
 ## ⚙️ Langages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -52,6 +54,7 @@
 
 ## 📍 Me trouver
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-noepetit.github.io-6B9CF5?style=flat&logo=googlechrome&logoColor=white)](https://noepetit.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/no%C3%A9-petit-a681b3331)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/noepetit)
 [![Mail](https://img.shields.io/badge/Mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:noe.petit@lamache.org)
