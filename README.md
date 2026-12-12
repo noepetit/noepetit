@@ -2,7 +2,7 @@
 
 🎓 Étudiant en 2e année de **BUT Informatique** à l'IUT d'Aix-en-Provence (Aix-Marseille Université)
 
-🔎 **Je recherche un stage de 10 semaines, du 19 avril au 25 juin 2027**, en développement web ou logiciel
+🔎 **Je recherche un stage de 10 semaines, du 19 avril au 25 juin 2027**, en cybersécurité
 
 🌐 **Mon portfolio : [noepetit.github.io](https://noepetit.github.io)**
 
